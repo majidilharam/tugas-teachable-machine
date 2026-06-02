@@ -1,0 +1,4 @@
+0 rubik
+1 stik PS
+2 hp
+3 lampu tidur
